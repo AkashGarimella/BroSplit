@@ -237,8 +237,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👤 Author
 
 **Your Name**
-- Twitter: [@yourusername](https://twitter.com/AkashGarimellaa)
-- GitHub: [@yourusername](https://github.com/AkashGarimella)
+- Twitter: [@AkashGarimellaa](https://twitter.com/AkashGarimellaa)
+- GitHub: [@AkashGarimella](https://github.com/AkashGarimella)
 
 ## 🙏 Acknowledgments
 
